@@ -10,9 +10,9 @@ sourdough overhead like a champion. The loaf is hilariously lopsided: one side
 puffed up golden-brown, the other slumped pale and doughy, steam still rising.
 Around it: a tipped flour sack, flour footprints on the counter, a smeared
 mixing bowl, a rolling pin, and a warm glowing oven behind. Its big amber eyes
-say masterpiece. A stdlib-only Python program writes the single 1024x1024
-image to `/output/entry.png`; no network, no text, no collage, no panels --
-one proud robot, one lopsided loaf, one frame.
+say masterpiece. A stdlib-only Python program draws the scene procedurally
+and writes the single 1024x1024 PNG to `/output/entry.png`; no network, no
+text, no collage, no panels -- one proud robot, one lopsided loaf, one frame.
 
 ## Run it
 
